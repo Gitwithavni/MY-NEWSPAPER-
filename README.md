@@ -1,6 +1,8 @@
 
 # 📰 The Daily Newspaper
+## Live Demo
 
+[🌐 View The Daily Newspaper](https://gitwithavni.github.io/MY-NEWSPAPER-/)
 ## About the Project
 The Daily Newspaper is my first HTML project created during MERN Stack training. It is a simple newspaper webpage that displays news related to India and Space.
 
